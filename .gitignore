@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+venv/
+.env
+*.env
+.venv/
+
+# FAISS index (rebuilt on startup)
+*.index
+*.pkl
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+*.iml
+*.ipr
+*.iws
+.idea/
+.vscode/
+android/
+ios/
+linux/
+macos/
+windows/
+
+# Misc
+.DS_Store
+*.log
+node_modules/
